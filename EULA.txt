@@ -7,7 +7,7 @@ Last Updated: 2026
 •	Type: Desktop application for managing and organizing texts
 •	Operating System: Microsoft Windows
 •	Developer and Publisher: Nazir Amr
-•	Copyright: © 2026 Nazir Amr. All rights reserved.
+•	Copyright: © 2026 Saturn-Nebula. All rights reserved.
 
 2. Acceptance
 By installing, using, or running Textory, you explicitly acknowledge and agree to be bound by all terms of this End User License Agreement (EULA).
@@ -44,7 +44,7 @@ Any commercial use without a valid commercial license constitutes a direct viola
 •	The free version does not grant rights for commercial use.
 •	Companies or institutions wishing to use the program for commercial purposes must obtain a valid commercial license.
 •	To obtain a commercial license, please contact:
-https://nazir-amr.github.io/Textory
+https://Saturn-Nebula.github.io/Textory
 
 7. Intellectual Property Rights
 Textory and all of its components are the exclusive intellectual property of the Publisher, including, but not limited to:
@@ -92,7 +92,7 @@ By using Textory, you acknowledge that you:
 •	Fully understood it
 •	Agree to all provisions stated herein without reservation
 
-© 2026 Nazir Amr – All rights reserved
+© 2026 Saturn-Nebula – All rights reserved
 __________________________________________________
 Deutsch:
 Textory – Endbenutzer-Lizenzvereinbarung (EULA)
@@ -103,7 +103,7 @@ Letzte Aktualisierung: 2026
 •	Typ: Desktop-Anwendung zur Verwaltung und Organisation von Texten
 •	Betriebssystem: Microsoft Windows
 •	Entwickler und Herausgeber: Nazir Amr
-•	Urheberrecht: © 2026 Nazir Amr. Alle Rechte vorbehalten.
+•	Urheberrecht: © 2026 Saturn-Nebula. Alle Rechte vorbehalten.
 
 2. Zustimmung
 Durch die Installation, Nutzung oder Ausführung von Textory erkennen Sie ausdrücklich an und erklären sich damit einverstanden, an alle Bedingungen dieser Endbenutzer-Lizenzvereinbarung (EULA) gebunden zu sein.
@@ -140,7 +140,7 @@ Jegliche kommerzielle Nutzung ohne gültige kommerzielle Lizenz stellt einen dir
 •	Die kostenlose Version gewährt keine Rechte zur kommerziellen Nutzung.
 •	Unternehmen oder Institutionen, die das Programm kommerziell nutzen möchten, müssen eine gültige kommerzielle Lizenz erwerben.
 •	Um eine kommerzielle Lizenz zu erhalten, kontaktieren Sie bitte:
-https://nazir-amr.github.io/Textory
+https://Saturn-Nebula.github.io/Textory
 
 7. Geistige Eigentumsrechte
 Textory und alle seine Bestandteile sind ausschließliches geistiges Eigentum des Herausgebers, einschließlich, aber nicht beschränkt auf:
@@ -187,7 +187,7 @@ Durch die Nutzung von Textory bestätigen Sie, dass Sie:
 •	Sie vollständig verstanden haben
 •	Allen Bestimmungen uneingeschränkt zugestimmt haben
 
-© 2026 Nazir Amr – Alle Rechte vorbehalten
+© 2026 Saturn-Nebula – Alle Rechte vorbehalten
 __________________________________________________
 العربية: 
 Textory اتفاقية ترخيص المستخدم النهائي (EULA)
@@ -199,7 +199,7 @@ End User License Agreement
 •	النوع: برنامج مكتبي لإدارة وتنظيم النصوص
 •	نظام التشغيل: Microsoft Windows
 •	المطوّر والناشر: Nazir Amr 
-•	حقوق النشر Nazir Amr © جميع الحقوق محفوظة.
+•	حقوق النشر Saturn-Nebula © جميع الحقوق محفوظة.
 
 2.	القبول
 باستخدامك أو تثبيتك أو تشغيلك لبرنامج Textory، فإنك تقرّ وتوافق صراحةً على الالتزام بجميع بنود اتفاقية ترخيص المستخدم النهائي (EULA) هذه.
@@ -235,7 +235,7 @@ Textory هو برنامج مكتبي يهدف إلى تحسين الإنتاجي
 •	الإصدار المجاني من البرنامج لا يمنح حق الاستخدام التجاري.
 •	يجب على الشركات والمؤسسات الراغبة في استخدام البرنامج لأغراض تجارية الحصول على ترخيص تجاري صالح.
 •	للحصول على الترخيص التجاري، يرجى التواصل عبر البريد الإلكتروني:
-https://nazir-amr.github.io/Textory
+https://Saturn-Nebula.github.io/Textory
 
 7.	حقوق الملكية الفكرية
 يُعد برنامج Textory وجميع مكوناته ملكية فكرية حصرية للناشر، بما في ذلك – على سبيل المثال لا الحصر:
@@ -282,6 +282,6 @@ https://nazir-amr.github.io/Textory
 •	فهمتها بالكامل.
 •	وافقت على جميع البنود الواردة فيها دون أي تحفظ.
 
-© 2026 Nazir Amr – All rights reserved.
+© 2026 Saturn-Nebula – All rights reserved.
 
 
